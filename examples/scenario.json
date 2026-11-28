@@ -1,0 +1,13 @@
+{
+  "name": "shared-system-prefix-with-template-update",
+  "events": [
+    { "type": "register", "tenantId": "tenant-a", "modelVersion": "v1", "digests": ["sys0", "sys1", "a-tpl0"] },
+    { "type": "request", "id": "a-1", "tenantId": "tenant-a", "modelVersion": "v1", "digests": ["sys0", "sys1", "a-tpl0", "a-q0"] },
+    { "type": "request", "id": "b-1", "tenantId": "tenant-b", "modelVersion": "v1", "digests": ["sys0", "sys1", "b-tpl0"] },
+    { "type": "request", "id": "b-2", "tenantId": "tenant-b", "modelVersion": "v1", "digests": ["sys0", "sys1", "b-tpl0"] },
+    { "type": "templateUpdate", "tenantId": "tenant-a", "modelVersion": "v1", "fromDigest": "a-tpl0" },
+    { "type": "request", "id": "a-2", "tenantId": "tenant-a", "modelVersion": "v1", "digests": ["sys0", "sys1", "a-tpl0"] },
+    { "type": "request", "id": "a-3", "tenantId": "tenant-a", "modelVersion": "v1", "digests": ["sys0", "sys1", "a-tpl1"] },
+    { "type": "request", "id": "a-4", "tenantId": "tenant-a", "modelVersion": "v2", "digests": ["sys0", "sys1", "a-tpl1"] }
+  ]
+}
